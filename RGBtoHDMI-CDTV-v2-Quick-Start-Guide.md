@@ -164,6 +164,13 @@ The flex cables should be inside the CDTV case before fully inserting the main b
 
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20LEDs.JPG)
 
+# JP15 Toggle Switch
+
+* Make sure you set the JP15 toggle switch to:
+
+  * **UP** - for **A500** mode - which will boot to the **Kickstart ROM**.
+  * **DOWN** - for **CDTV** mode - which will boot the **extended ROM**.
+
 # CPLD Recovery Menu
 
 **This step is required only if the CPLD chip has not already been programmed.**
