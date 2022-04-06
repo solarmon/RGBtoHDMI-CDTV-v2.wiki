@@ -48,31 +48,72 @@ Please make sure you orientate the Pi correctly on to the RGBtoHDMI board, other
 * Mount the Pi facing down on to the Pi header, with the ports facing towards the inside of the board.
 * Screw back the M.25 screw back to secure the Pi in position.
 
-###Pi Orientation picture###
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Pi%20Orientation.JPG)
 
 # Installation
 
+## HDMI FFC Flex Connector ##
+
+* Connect the Mini HDMI FPV cable and connector 
+
+Pull out the retaining clip before inserting the Mini HDMI FPV flex cable into FPV20 connector. The contacts on the FPV flex cable should be facing up. Once insert then push in the retaining clip so that it locks in.
+
+Connector the Mini HDMI connector in to the Pi and fold in the flex cable underneath it.
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Mini%20HDMI%20FPV%20Connector%20-%20Above%20-%20Close.JPG)
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Mini%20HDMI%20FPV%20Connector%20-%20Side.JPG)
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Mini%20HDMI%20FPV%20Connector%20-%20Above.JPG)
+
+
+
 ## Side Flex Cables ##
 
-* Take 2 x 30cm flex cables, make sure the upper/outer flex cable (for Denise adapter) has the blue marker face up/out, and the lower/inner flex cable (for mouse/joystick ports adapter) has the blue marker facing down/in).
+* Take 2 x 30cm flex cables, make sure:
 
-### Side flex cables picture ###
+  * the upper/outer flex cable (for mouse/joystick ports adapter) has the contacts facing up and the blue marker face down/in
+  * the lower/inner flex cable (for Denise adapter) has the contacts facing down and the blue marker facing up/out).
+
+* Important: make a note of which is which for installation of the other end further down.
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Side%20Flex%20Connectors.JPG)
 
 ## RGBtoHDMI CDTV Board
 
 * Remove the existing Video Slot board - unscrewing any existing screws holding it in.
+* I would recommend inserting the flex cables in the connectors first, before trying to insert the main board.
+* Connect the Denise adapter cable first in to FFC1 connector:
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20Denise%20Adapter%20Cable.JPG)
+
+* Then connect the mouse/joystick adapter flex cable (in to FFC2 connector:
+
+* Make sure the retaining clips are fully push in - not like in this picture:
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20Both%20Flex%20Cables.JPG)
+
+But like in this picture:
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20Both%20Flex%20Close.JPG)
 
 * When inserting the RGBtoHDMI board, make sure it is inserted in to the plastic guide slot on each side.
 
-###picture###
-
 * Be careful to make sure all of the flex cable is inside, so that it does not get pinched and damaged when pushing the RGBtoHDMI board all the way in.
 
-###picture###
+In this picture it is not inside the CDTV case, so it will get pinched:
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20Flex%20Cable%20Warning%201.JPG)
+
+The flex cables should be inside the CDTV case before fully inserting the main board:
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20Flex%20Cable%20Warning%202.JPG)
 
 * Push the RGBtoHDMI board all the way in and you should feel it seat into the Video Slot connector. Secure the board with the two original screws, if they exist.
 
-###picture###
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20Inserted.JPG)
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20LEDs.JPG)
 
 ## Denise Breakout Board
 
