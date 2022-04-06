@@ -111,33 +111,58 @@ The flex cables should be inside the CDTV case before fully inserting the main b
 
 * Push the RGBtoHDMI board all the way in and you should feel it seat into the Video Slot connector. Secure the board with the two original screws, if they exist.
 
+
+
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20Inserted.JPG)
 
-![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20LEDs.JPG)
+
 
 ## Denise Breakout Board
 
 * Remove the Denise chip using an appropriate chip remover tool.
 * Put the Denise chip in to the Denise breakout board, making sure the orientation is correct - the notch should be on the end opposite the FFC connector.
 * Insert the Denise breakout board on to the Denise socket, making sure that the FFC connector end is facing the rear of the CDTV.  
-
-###picture###
-
 * When connecting the FFC Flex cable to the FFC connector the **blue** side of it must be facing **up**.
 
-###picture###
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Denise%20Adapter%20-%20Flex%20Connector.JPG)
 
 * Connect the 10cm Dupont cable between JP15 on the Denise adapter and the JP15 on the CDTV motherboard.
 
-###picture###
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Denise%20Adapter%20-%20Flex%20Connector%20and%20JP15%20Cable.JPG)
 
 ## Mouse and Joystick Adapter
+* Remove U75 chip (using suitable chip removal tools and techniques) and put in the Mouse/Joystick adapter board, making note of the orientation.
+* Put the U75 chip in to the Mouse/Joystick adapter socket, making note of the orientation.
+* Connect the third flex cable to the FFC18 connector, making sure the blue marker is facing up, and the retaining clip is fully closed. 
 
-TBC
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Mouse%20Joystick%20Adapter.JPG)
 
 ## Flex Cable Extender
 
-TBC
+* The other end of the flex cable from the Mouse/Joystick adapter needs to be connected to the FFC extender board. You will have to fold the flex cable so that it orientated correctly.
+
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20FFC%20Extender%20-%20Close.JPG)
+
+* Both flex cables for the Mouse/Joystick port should be connected to the FFC extender board with the blue marker facing down on the connecttor.
+
+* Make sure the retaining clips are fully inserted, unlike in this picture:
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20FFC%20Extender%20-%20Below.JPG)
+
+* The fully assembled Mouse/Joystick adapter, flex cables and extender boards should look like this:
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Mouse%20Joystick%20Adapter%20-%20Complete.jpg)
+
+## Full Assembled
+
+* This is how it should look when fully assembled:
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Fully%20Assembled.JPG)
+
+* If all connected up correctly, when powered on, you should have the Red LED light up for +5V and the Yellow LED light up for +3.3V from the Pi. (Note: the 3.3V LED is a bit dim, so you may need to look closely).
+
+![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20LEDs.JPG)
 
 # CPLD Recovery Menu
 
