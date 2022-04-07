@@ -8,6 +8,8 @@ https://github.com/solarmon/RGBtoHDMI-CDTV-v2/wiki/RGBtoHDMI-CDTV-v2-Quick-Start
 
 # Requirements
 
+The solution does **NOT** come with a Raspberry Pi, so you will need:
+
 * A Raspberry Pi Zero, one of:
 
   - Rasberry Pi Zero **1.3** (No Wireless, No Header)
