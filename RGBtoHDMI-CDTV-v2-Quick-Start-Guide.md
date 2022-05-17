@@ -231,8 +231,19 @@ The port uses standard 2.54mm pitch header pins, and you can connect to them usi
 
 Even though the serial output port provides **+5V**, **GND**, **TX** and **RX** pins, you really only need to connect to the **TX** pin and set the serial baud rate to **115200**.
 
-# Issues and Support
+# Known Issues
+
+## Mouse Compatibility
+
+Some mice do not immediately work on the Commodore CDTV when it is first powered on. When first powered on, the Commodore CDTV gets into a mode where it will only work with the mouse signals coming from a CDTV remote controller. If you have a mouse plugged in to Port 1 then this mouse and the remote control mouse will not work and will clash with each other.
+
+The **workaround **is to use the CDTV remote controller to switch to **Joystick mode**, then back to **Mouse mode**. This seems to then allow for the mouse in Port 1 to start working, and will continue to work, even the CDTV restarts/reboots again (as long as it does not completely lose power.
+
+Certain mice seem to work immediately without having to apply the workaround.
+
+# Technical Support
 
 If you have any issues with the initial setup and use of this RGBtoHDMI board then please raise a ticket at:
 
 https://github.com/solarmon/RGBtoHDMI-CDTV-v2/issues
+
