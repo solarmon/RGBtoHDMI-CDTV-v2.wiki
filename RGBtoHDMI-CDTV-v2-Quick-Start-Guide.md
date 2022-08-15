@@ -58,7 +58,7 @@ Please make sure you orientate the Pi correctly on to the RGBtoHDMI board, other
 
 * Connect the Mini HDMI FPV cable and connector 
 
-Pull out the retaining clip before inserting the Mini HDMI FPV flex cable into FPV20 connector. The contacts on the FPV flex cable should be facing up. Once insert then push in the retaining clip so that it locks in.
+Pull out the retaining clip before inserting the Mini HDMI FPV flex cable (20pin 0.5mm pitch, opposite side connector) into the FPV20 connector. The contacts on the FPV flex cable should be facing up. Once insert then push in the retaining clip so that it locks in.
 
 Connector the Mini HDMI connector in to the Pi and fold in the flex cable underneath it.
 
@@ -72,7 +72,7 @@ Connector the Mini HDMI connector in to the Pi and fold in the flex cable undern
 
 ## Side Flex Cables ##
 
-* Take 2 x 30cm flex cables, make sure:
+* Take 2 x 30cm flex cables (18pin 1mm pitch, same side connector), make sure:
 
   * the upper/outer flex cable (for mouse/joystick ports adapter) has the contacts facing up and the blue marker face down/in
   * the lower/inner flex cable (for Denise adapter) has the contacts facing down and the blue marker facing up/out).
@@ -89,7 +89,7 @@ Connector the Mini HDMI connector in to the Pi and fold in the flex cable undern
 
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Main%20Board%20-%20Denise%20Adapter%20Cable.JPG)
 
-* Then connect the mouse/joystick adapter flex cable (in to FFC2 connector:
+* Then connect the mouse/joystick adapter flex cable (18pin 1mm pitch, same side connector) in to FFC2 connector:
 
 * Make sure the retaining clips are fully push in - not like in this picture:
 
@@ -135,7 +135,7 @@ The flex cables should be inside the CDTV case before fully inserting the main b
 ## Mouse and Joystick Adapter
 * Remove U75 chip (using suitable chip removal tools and techniques) and put in the Mouse/Joystick adapter board, making note of the orientation.
 * Put the U75 chip in to the Mouse/Joystick adapter socket, making note of the orientation.
-* Connect the third flex cable to the FFC18 connector, making sure the blue marker is facing up, and the retaining clip is fully closed. 
+* Connect the third flex cable (18pin 1mm pitch, same side connector) to the FFC18 connector, making sure the blue marker is facing up, and the retaining clip is fully closed. 
 
 ![](https://github.com/solarmon/RGBtoHDMI-CDTV-v2/blob/main/Installation/RGBtoHDMI%20CDTV%20v2%20-%20Mouse%20Joystick%20Adapter.JPG)
 
