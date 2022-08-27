@@ -23,9 +23,6 @@ The solution does **NOT** come with a Raspberry Pi, so you will need:
   - for use in the Raspberry Pi for the firmware and for storing screen captures. (**CAPTURE** button to take a screen capture)
   - The RGBtoHDMI Raspberry Pi software takes up less than 50MB of space, so most micro SD card storage sizes will be suitable.
 
-* Mini HDMI adapter/cable
-  - The Raspberry Pi Zero has a mini HDMI connector, and this needs to be presented to the outside of the Amiga case.
-
 # Preparing the micro SD card
 
 * Make sure the micro SD card is formatted as FAT32.
