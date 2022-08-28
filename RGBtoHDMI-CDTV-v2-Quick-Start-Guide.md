@@ -20,7 +20,7 @@ The solution does **NOT** come with a Raspberry Pi, so you will need:
 **Note:** The RGBtoHDMI solution does not use or require wireless, but getting the WH version may be the easiest and most convenient. If there is no header, you will have to source and solder it on yourself.
 
 * Micro SD card
-  - for use in the Raspberry Pi for the firmware and for storing screen captures. (**CAPTURE** button to take a screen capture)
+  - for use in the Raspberry Pi for the firmware and for storing screen captures. (**DOWN** (SW2) button to take a screen capture)
   - The RGBtoHDMI Raspberry Pi software takes up less than 50MB of space, so most micro SD card storage sizes will be suitable.
 
 # Preparing the micro SD card
