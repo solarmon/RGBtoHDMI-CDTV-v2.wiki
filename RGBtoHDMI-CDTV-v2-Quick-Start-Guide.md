@@ -55,7 +55,7 @@ Please make sure you orientate the Pi correctly on to the RGBtoHDMI board, other
 
 * Connect the Mini HDMI FPV cable and connector 
 
-Pull out the **black retaining clip** before inserting the Mini HDMI FPV flex cable (20pin 0.5mm pitch, opposite side connector) into the FPV20 connector. The contacts on the FPV flex cable should be facing up. Once insert then push in the **black retaining clip** so that it locks in.
+Pull out the **black retaining clip** before inserting the Mini HDMI FPV flex cable (20pin 0.5mm pitch, **opposite** side connector) into the FPV20 connector. The contacts on the FPV flex cable should be facing up. Once insert then push in the **black retaining clip** so that it locks in.
 
 Connector the Mini HDMI connector in to the Pi and fold in the flex cable underneath it.
 
