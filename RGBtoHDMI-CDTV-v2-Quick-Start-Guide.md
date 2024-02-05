@@ -39,6 +39,23 @@ At least **20211224_c97f06a** stable or **beta51** beta release is currently req
 
 * Unzip the file and copy the whole contents of it to the root of the micro SD card.
 
+# Button Mode
+
+The RGBtoHDMI CDTV v2 boards have three buttons. By default the RGBtoHDMI firmware is configured to work in **3 Button Mode**. However, this applies to the CPLD based models:
+
+* RGBtoHDMI CDTV v2 (TQFP)
+* RGBtoHDMI CDTV v2 (PLCC)
+
+For the **SOIC** based model:
+
+* RGBtoHDMI CDTV v2 (SOIC)
+
+you will need to make a small config change to enable 3 button support. Otherwise, it will work in **Single Button Mode**.
+
+Edit the `Profiles/Default.txt` on the SD card and set the `single_button_mode` value to `1`:
+
+`single_button_mode=1`
+
 # Pi Orientation
 
 Please make sure you orientate the Pi correctly on to the RGBtoHDMI board, otherwise you may damage it.
