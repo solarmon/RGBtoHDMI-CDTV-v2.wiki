@@ -39,6 +39,29 @@ At least **20211224_c97f06a** stable or **beta51** beta release is currently req
 
 * Unzip the file and copy the whole contents of it to the root of the micro SD card.
 
+# Audio Support
+
+If you have the audio add-on board installed on your RGBtoHDMI board, then you need firmware that supports it.
+
+Further details about RGBtoHDMI audio support can be found at:
+
+https://github.com/hoglet67/RGBtoHDMI/wiki/Audio
+
+Beta 66 firmware is the minimum required to support audio - get it from:
+
+https://github.com/IanSB/RGBtoHDMI/releases
+
+However, for three button support, the config needs to be changed manually to:
+
+```
+cpld_single_button_mode=0
+simple_single_button_mode=0
+```
+
+However, Alpha 67A firmware, fixes this three button issue, and no config changes are required - get it from:
+
+https://github.com/IanSB/RGBtoHDMI/issues/43
+
 # Button Mode
 
 The RGBtoHDMI CDTV v2 boards have three buttons. By default the RGBtoHDMI firmware is configured to work in **3 Button Mode**. However, this applies to the CPLD based models:
